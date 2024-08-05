@@ -1,0 +1,6 @@
+[Welcome to the BeeDataset wiki!
+](https://github.com/barionleg/BeeDataset/wiki/)
+
+part of https://github.com/ibanknatoPrad/BeeAlarmed
+
+https://raw.githubusercontent.com/barionleg/BeeDataset/4b53e95b3f4d71139cd62dc5ec37b8fc2a198d44/examples/bsp_content.jpeg
