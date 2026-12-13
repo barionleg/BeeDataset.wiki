@@ -1,5 +1,6 @@
-[Welcome to the BeeDataset wiki!
-](https://github.com/barionleg/BeeDataset/wiki/)
+[Welcome to the BeeDataset wiki!](https://github.com/barionleg/BeeDataset/wiki/)
+
+likalt: file:///E:/WEBB_OFFLINE/bee/raspbee.de/https@raspbee.de/default.htm
 
 part of https://github.com/ibanknatoPrad/BeeAlarmed
 
