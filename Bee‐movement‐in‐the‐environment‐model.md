@@ -1,0 +1,4 @@
+[Welcome to the Bee-movement-in-the-environment-model wiki!](https://github.com/barionleg/Bee-movement-in-the-environment-model/wiki/Home/)
+
+
+Model of movement of bees in the environment, created from spatial data (elevation, land cover...). This model describes the way bees explore the surroundings of selected origin point, when looking for food sources based on spatial data.  Model can also be used to test possibility of American foulbrood (AFB) infection of bees through robbing in specified locations   This model requires GAMA Platform software version 1.8 (  https://gama-platform.github.io/download)
