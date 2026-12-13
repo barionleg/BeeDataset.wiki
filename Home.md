@@ -17,3 +17,5 @@ https://gama-platform.org/wiki/Home
 
 https://github.com/orgs/gama-platform/repositories
 
+https://github.com/uoxyc/gama/wiki
+
