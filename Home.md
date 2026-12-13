@@ -10,3 +10,4 @@ part of https://github.com/ibanknatoPrad/BeeAlarmed
 
 https://github.com/tensorflow/datasets/blob/master/tensorflow_datasets/datasets/bee_dataset/bee_dataset_dataset_builder.py
 
+https://github.com/uoxyc/datasets/tree/master/tensorflow_datasets/datasets/bee_dataset
